@@ -1,0 +1,57 @@
+/* ============================================
+   NEW LIFE CHRISTIAN ACADEMY KAYONZA
+   Design System & Styles
+   ============================================ */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-primary: #1B3A6B;
+  --color-primary-light: #2A5298;
+  --color-primary-dark: #0F2647;
+  --color-accent: #D4A843;
+  --color-accent-light: #E8C96A;
+  --color-accent-dark: #B8922F;
+  --color-light: #F8F9FA;
+  --color-white: #FFFFFF;
+  --color-text: #2D2D2D;
+  --color-text-light: #6B7280;
+  --color-border: #E5E7EB;
+  --color-success: #22C55E;
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem;
+  --text-lg: 1.125rem; --text-xl: 1.25rem; --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem; --text-4xl: 2.25rem; --text-5xl: 3rem; --text-6xl: 3.75rem;
+  --radius-sm: 0.375rem; --radius-md: 0.5rem; --radius-lg: 0.75rem;
+  --radius-xl: 1rem; --radius-2xl: 1.5rem; --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1);
+  --shadow-gold: 0 4px 14px rgba(212,168,67,0.3);
+  --transition-fast: 150ms ease; --transition-base: 300ms ease; --transition-slow: 500ms ease;
+  --container-max: 1200px; --container-padding: 1.5rem;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); font-size: var(--text-base); line-height: 1.6; color: var(--color-text); background: var(--color-white); overflow-x: hidden; }
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; transition: color var(--transition-fast); }
+ul, ol { list-style: none; }
+button, input, textarea, select { font-family: inherit; font-size: inherit; outline: none; border: none; }
+button { cursor: pointer; }
+h1,h2,h3,h4,h5,h6 { font-family: var(--font-heading); font-weight: 700; line-height: 1.2; color: var(--color-primary); }
+
+.container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--container-padding); }
+.section { padding: 5rem 0; }
+.section-light { background: var(--color-light); }
+.section-primary { background: var(--color-primary); color: var(--color-white); }
+.section-primary h2, .section-primary h3 { color: var(--color-white); }
+.section-header { text-align: center; margin-bottom: 3rem; }
+.section-header h2 { font-size: var(--text-4xl); margin-bottom: 1rem; position: relative; display: inline-block; }
+.section-header h2::after { content:''; position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); width: 60px; height: 3px; background: linear-gradient(90deg, var(--color-accent), var(--color-accent-light)); border-radius: var(--radius-full); }
+.section-header p { font-size: var(--text-lg); color: var(--color-text-light); max-width: 600px; margin: 1.5rem auto 0; }
+.section-primary .section-header p { color: rgba(255,255,255,0.8); }
+.text-center { text-align: center; }
+.text-accent { color: var(--color-accent); }
